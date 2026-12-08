@@ -1,0 +1,16 @@
+[project]
+name = "xrpl-agentbricks-workshop"
+version = "1.0.0"
+description = "Hands-on workshop: build, deploy, and evaluate an agent with the Databricks Agent Bricks CLI"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+quickstart = "workshop.quickstart:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["workshop"]

@@ -1,0 +1,8 @@
+[
+  {"table": "mainnet_transactions_silver", "layer": "silver", "description": "One row per validated transaction: type, accounts, fee, amount (XRP drops or issued-currency fields), full tx and metadata JSON."},
+  {"table": "ledger_objects_silver", "layer": "silver", "description": "Latest state of every ledger object (AccountRoot, Escrow, AMM, DID, ...) with its full JSON."},
+  {"table": "gold_escrows", "layer": "gold", "description": "One row per escrow with lifecycle status. Built from EscrowCreate/EscrowFinish/EscrowCancel. Column amount_xrp assumes the escrowed asset is XRP."},
+  {"table": "gold_amm_pools", "layer": "gold", "description": "AMM pool state: assets, LP token balance, trading fee, TVL. Built from AMMCreate/AMMDeposit/AMMWithdraw/AMMClawback."},
+  {"table": "gold_did_registry", "layer": "gold", "description": "Decentralized identifiers registered on-ledger. Built from DIDSet/DIDDelete."},
+  {"table": "gold_daily_tx_summary", "layer": "gold", "description": "Daily transaction counts and fees by TransactionType."}
+]
