@@ -117,8 +117,10 @@ Everything here runs on your laptop. Nothing is deployed yet.
    ```
    correct_category    100%
    cites_spec          100%
-   lists_dependencies   71%
+   lists_dependencies  100%
    ```
+
+   The LLM judges can vary from run to run, usually between 70% and 100%.
 
    | Scorer | Type | What it checks |
    |---|---|---|
@@ -129,8 +131,9 @@ Everything here runs on your laptop. Nothing is deployed yet.
 2. **Open the link the script prints.** For each amendment, MLflow shows the question, the agent's
    answer, a pass or fail for each scorer, and the trace behind the answer.
 
-3. **Open a row an LLM judge failed** and read the judge's explanation. This is how you find the
-   answers worth looking at, without reading every one.
+3. **Read a judge's explanation.** Open a row an LLM judge failed, if there is one; otherwise open
+   any row. Each judge explains why it passed or failed the answer, which is how you find the
+   answers worth a closer look without reading every one.
 
 ---
 
